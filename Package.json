@@ -1,0 +1,1 @@
+{"name":"frogie-server","version":"1.0.0","scripts":{"start":"node ai-server.js"},"engines":{"node":">=20.6"}}
